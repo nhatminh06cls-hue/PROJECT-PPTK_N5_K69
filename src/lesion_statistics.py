@@ -124,7 +124,7 @@ def assess(rows, models, seed):
 
 def score(x,fit):
     z = (x-np.asarray(fit['center']))/fit['scale']
-    return fit['intercept']+z@np.asarray(fit['coefficients'])
+    return fit['intercept'] + z @ np.asarray(fit['coefficients'])
 
 
 def fit_logistic(x,y):
