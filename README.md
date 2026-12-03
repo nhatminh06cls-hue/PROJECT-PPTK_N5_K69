@@ -33,7 +33,7 @@ python run.py report      # sinh báo cáo tiến độ
 Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TRA`.
 
 ## 5. Giới hạn của nghiên cứu
-[ĐIỀN M4: cỡ mẫu, sai lệch dữ liệu, phạm vi áp dụng]
+Kết quả áp dụng cho ảnh đã có mask. Mức cải thiện khác nhau giữa các bộ. Hai ngưỡng khóa từ BUS-BRA dẫn tới số ca bỏ sót khác nhau ở QAMEBI. Thiếu mã bệnh nhân ở QAMEBI nên chưa kiểm tra được độc lập theo bệnh nhân. Dự án là phân tích hồi cứu cho học phần, cần đánh giá tiền cứu trước khi suy rộng. [Báo cáo cuối](reports/final_report.md).
 
 ---
 
