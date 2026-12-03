@@ -13,33 +13,33 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Bối cảnh** (thực trạng y tế hoặc kỹ thuật và khoảng trống tri thức)
 
-[ĐIỀN M1: bối cảnh]
+Ảnh siêu âm vú cho phép mô tả mức xám và đường viền của tổn thương. Độ sáng và tương phản có thể thay đổi giữa các lần thu nhận hoặc tiền xử lý ảnh. Hình dạng là đặc trưng đã được nghiên cứu trong siêu âm vú. Nhóm tập trung vào giá trị bổ sung của một phép đo hình dạng cụ thể so với mô tả mức xám, khi áp dụng cùng cách phân tích trên bộ ảnh khác. [Nghiên cứu về đặc trưng hình thái](https://doi.org/10.1002/uog.5205).
 
 **Các bên liên quan** (ai hưởng lợi hoặc chịu tác động)
 
-[ĐIỀN M1: các bên liên quan]
+Nhóm nghiên cứu ảnh y sinh và bác sĩ chẩn đoán hình ảnh có thể dùng kết quả để đánh giá mức đóng góp của thông tin đường viền khi xây dựng phương pháp hỗ trợ phân loại tổn thương.
 
 ## Câu hỏi
 
 **Quần thể** (đối tượng và tiêu chí chọn, loại)
 
-[ĐIỀN M1: quần thể]
+Ảnh siêu âm vú có vùng tổn thương được khoanh sẵn (mask) và nhãn tham chiếu lành hoặc ác. Dùng BUS-BRA để phát triển công thức, dùng BrEaST và QAMEBI để đánh giá trên bộ ảnh khác. Chỉ nhận cặp ảnh và mask ghép được, mask có diện tích dương và có nhãn lành hoặc ác. Đơn vị phân tích là ảnh tổn thương. [BUS-BRA](https://doi.org/10.1002/mp.16812), [BrEaST](https://doi.org/10.1038/s41597-024-02984-z), [QAMEBI](https://doi.org/10.1016/j.compbiomed.2022.106438).
 
 **Can thiệp hoặc phơi nhiễm** (PICO hoặc PECO; phép đo mới nếu là nghiên cứu đo lường)
 
-[ĐIỀN M1: can thiệp hoặc phơi nhiễm]
+Bổ sung vào hồi quy logistic một biến hình dạng tính từ mask: tỷ lệ diện tích của bao lồi nằm ngoài mask, bằng 1 trừ diện tích mask chia diện tích bao lồi. Bao lồi là vùng lồi nhỏ nhất bao kín mask.
 
 **So sánh** (nhóm hoặc phương pháp tham chiếu)
 
-[ĐIỀN M1: so sánh]
+Đối chứng dùng hồi quy logistic với ba biến tính trên pixel trong mask: trung vị mức xám, khoảng tứ phân vị và tỷ lệ pixel có mức xám bằng 0. Nhánh bổ sung dùng cùng ba biến và thêm biến hình dạng. Hai công thức được ước lượng trên cùng tập phát triển BUS-BRA và so theo cặp trên cùng các ảnh đánh giá.
 
 **Kết cục** (biến đo, đơn vị, thời điểm)
 
-[ĐIỀN M1: kết cục]
+Kết cục chính là chênh lệch độ đặc hiệu, tính bằng điểm phần trăm, giữa hai công thức tại điểm vận hành có độ đặc hiệu cao nhất với điều kiện độ nhạy ít nhất 90%, xác định riêng từ đường ROC của mỗi công thức trên từng bộ đánh giá. Độ nhạy là tỷ lệ tổn thương ác được nhận diện đúng. Độ đặc hiệu là tỷ lệ tổn thương lành được phân loại đúng. Nhãn tham chiếu do từng bộ dữ liệu cung cấp.
 
 **Câu hỏi nghiên cứu** (một câu hỏi chính)
 
-[ĐIỀN M1: câu hỏi nghiên cứu]
+Trên ảnh siêu âm vú có vùng tổn thương đã khoanh và nhãn lành–ác, thêm một đặc trưng hình dạng vào mô hình hồi quy logistic dựa trên mức xám có làm tăng độ đặc hiệu ở mức độ nhạy từ 90% trở lên khi áp dụng sang bộ ảnh khác không?
 
 ## Giả thuyết và tác động
 
