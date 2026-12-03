@@ -1,4 +1,4 @@
-# [ĐIỀN M2: tên dự án]
+# Đặc trưng hình dạng trong phân loại tổn thương vú trên siêu âm
 
 Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSDS)**.
 
@@ -9,10 +9,10 @@ Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSD
 > Sau khi tạo repo nhóm, xoá khối này và thay tiêu đề.
 
 ## 1. Mục tiêu dự án
-[ĐIỀN M2: bài toán y sinh và câu hỏi nghiên cứu chính]
+Định lượng thay đổi độ đặc hiệu khi thêm một đặc trưng hình dạng vào hồi quy logistic dựa trên mức xám, ở độ nhạy tối thiểu 90%. Tổn thương đã có vùng khoanh và nhãn tham chiếu. So sánh theo cặp trên cùng ảnh. [Câu hỏi nghiên cứu](docs/01_CLINICAL_QUESTION_TEMPLATE.md).
 
 ## 2. Mô tả dữ liệu
-[ĐIỀN M2: nguồn gốc, cỡ mẫu, biến chính, giấy phép]
+BUS-BRA dùng để phát triển hai công thức trên 681/1.064 bệnh nhân. BrEaST có 252 ca đủ điều kiện và QAMEBI có 232 ảnh tổn thương. Biến đầu vào gồm trung vị, khoảng tứ phân vị, tỷ lệ pixel bằng 0 và phần diện tích bao lồi nằm ngoài mask. Dữ liệu gốc được lấy từ các nguồn có giấy phép CC BY 4.0 (BUS-BRA, BrEaST) và CC BY-NC 4.0 (QAMEBI). [Nguồn và điều kiện truy cập](data/manifest.yml).
 
 ## 3. Quy trình làm việc
 Dữ liệu thô → `notebooks/01_cleaning` → `02_eda` → `03_inference` → `reports/`.

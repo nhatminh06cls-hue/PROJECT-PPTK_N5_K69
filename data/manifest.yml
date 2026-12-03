@@ -1,7 +1,21 @@
+# Nguồn dữ liệu gốc (tải từ nhà phát hành, không commit ảnh hoặc metadata).
+sources:
+  - name: BUS-BRA
+    release: "Zenodo 8231412"
+    url: https://zenodo.org/records/8231412
+    article_doi: "10.1002/mp.16812"
+    license: CC BY 4.0
+    location: data/raw/BUS-BRA
+  - name: BrEaST
+    release: "TCIA Breast-Lesions-USG"
+    url: https://www.cancerimagingarchive.net/collection/breast-lesions-usg/
+    article_doi: "10.1038/s41597-024-02984-z"
+    license: CC BY 4.0
+    location: data/raw/BrEaST
+  - name: QAMEBI
+    release: "Benign.zip và Malignant.zip của tác giả"
+    url: https://qamebi.com/breast-ultrasound-images-database/
+    article_doi: "10.1016/j.compbiomed.2022.106438"
+    license: CC BY-NC 4.0
+    location: data/raw/QAMEBI
 datasets: []
-# Ví dụ một mục:
-# - file: data/processed/ten_tep.csv
-#   source: "nơi lấy"
-#   license: "CC BY 4.0"
-#   redistributable: false
-#   synthetic: false
