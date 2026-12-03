@@ -73,6 +73,7 @@ def test_notebook_fails_and_skips(filled):
 
 
 def test_blank_template_reports_missing(blank):
+    progress = blank / "reports/progress/M1.md"
+    progress.write_text("[ĐIỀN M1: ghi chú tiến độ]\n", encoding="utf-8")
     r = cp.run_checks(blank, "M1", offline=True, skip_notebooks=True)
-    if cp.PLACEHOLDER.search((blank / "README.md").read_text(encoding="utf-8")):
-        assert r[0][1] == cp.FAIL
+    assert r[0][1] == cp.FAIL
