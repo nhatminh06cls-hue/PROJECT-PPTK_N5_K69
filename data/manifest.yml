@@ -18,4 +18,9 @@ sources:
     article_doi: "10.1016/j.compbiomed.2022.106438"
     license: CC BY-NC 4.0
     location: data/raw/QAMEBI
-datasets: []
+datasets:
+  - file: data/processed/shape_evaluation.csv
+    source: "Số liệu tổng hợp của nhóm từ BUS-BRA, BrEaST và QAMEBI"
+    license: "Tổng hợp cho mục đích học thuật; ghi nguồn các bộ dữ liệu"
+    redistributable: true
+    synthetic: false

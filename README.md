@@ -17,7 +17,7 @@ BUS-BRA dùng để phát triển hai công thức trên 681/1.064 bệnh nhân.
 ## 3. Quy trình làm việc
 Dữ liệu thô → `notebooks/01_cleaning` → `02_eda` → `03_inference` → `reports/`.
 
-[ĐIỀN M3: mô tả các bước riêng của nhóm]
+`run.py data` lập bảng CSV từ số liệu tổng hợp đã lưu. Ba notebook kiểm tra đếm ca, mô tả mẫu, tính lại độ nhạy/đặc hiệu và vẽ chênh lệch độ đặc hiệu với KTC. Mã tái lập phép thử QAMEBI từ ảnh nguồn dùng hồi quy BUS-BRA đã cố định. [Cách chạy](data/README.md).
 
 ## 4. Cài đặt và thực thi
 Cần Python 3.12 trở lên và Git (hoặc dùng GitHub Codespaces). Chạy được trên Windows, macOS, Linux.
