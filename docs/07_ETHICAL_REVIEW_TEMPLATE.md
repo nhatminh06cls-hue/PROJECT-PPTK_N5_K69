@@ -13,15 +13,15 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Có dữ liệu về người không** (loại dữ liệu)
 
-[ĐIỀN M2: có dữ liệu về người không]
+Có. Phân tích thứ cấp hồi cứu ảnh siêu âm và nhãn đã công bố. Nhóm không tuyển người, can thiệp hoặc liên hệ bệnh nhân.
 
 **Quyền sử dụng và chấp thuận** (giấy phép, hội đồng đạo đức, chấp thuận tham gia)
 
-[ĐIỀN M2: quyền sử dụng và chấp thuận]
+Dùng theo điều khoản tại các kho được liệt kê trong manifest. Hồ sơ nguồn mô tả quản lý đạo đức của nghiên cứu gốc. Tài liệu này là sàng lọc hồi cứu của nhóm. Chưa đối chiếu quyết định riêng của trường dành cho đồ án.
 
 **Nguy cơ định danh** (biến có thể tái định danh và cách xử lý)
 
-[ĐIỀN M2: nguy cơ định danh]
+Ảnh và metadata có thể còn dấu hiệu liên kết. Giữ dữ liệu gốc và đầu ra cấp ảnh ngoài Git. Chỉ đưa lên chỉ số tổng hợp và mã xử lý.
 
 ## Phần B. Đánh giá đầy đủ
 

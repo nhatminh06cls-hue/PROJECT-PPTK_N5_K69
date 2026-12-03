@@ -13,25 +13,25 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Quy ước nhánh và commit** (theo CONTRIBUTING hoặc quy ước riêng)
 
-[ĐIỀN M2: quy ước nhánh và commit]
+Mỗi mốc có nhánh và PR review theo CONTRIBUTING. Gắn issue theo phần việc. Giữ phiên bản kế hoạch và tệp kết quả theo commit.
 
 **Môi trường** (phiên bản Python, tệp khoá phiên bản)
 
-[ĐIỀN M2: môi trường]
+Python 3.12+ với phiên bản thư viện trong `requirements.txt`. GitHub Actions chạy Python 3.13. Đường dẫn dữ liệu tương đối theo repo.
 
 **Từ điển dữ liệu** (vị trí và người cập nhật; xem data/data_dictionary.csv)
 
-[ĐIỀN M2: từ điển dữ liệu]
+`data/data_dictionary.csv` mô tả bảng tổng hợp dùng ở M3. Dự kiến TV1 kiểm toán nguồn và TV2 đối chiếu từ điển với bảng.
 
 ## Thực thi
 
 **Trình tự chạy** (lệnh và notebook theo thứ tự)
 
-[ĐIỀN M2: trình tự chạy]
+Chạy `python run.py setup`, `python run.py data`, `python run.py analysis` rồi `python run.py check`. Notebook 01 kiểm tra dữ liệu, 02 mô tả và 03 tính tỷ lệ cùng chênh lệch. Tái lập từ ảnh gốc cần tải riêng và dùng hướng dẫn trong `data/README.md`.
 
 **Hạt giống ngẫu nhiên** (mặc định 42)
 
-[ĐIỀN M2: hạt giống ngẫu nhiên]
+Dùng seed của phân tích gốc. QAMEBI: 91301. BrEaST: 90812. Ghi số lần lặp 5.000 và cách lấy mẫu.
 
 **Kết quả chạy lại trên máy sạch** (ai chạy, ngày, kết quả, khác biệt)
 
