@@ -1,6 +1,6 @@
 # Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
 title: "Giá trị bổ sung của đặc trưng hình dạng trong phân loại tổn thương vú trên siêu âm"
-milestone: M2            # mốc đang làm: M1, M2, M3, M4
+milestone: M3            # mốc đang làm: M1, M2, M3, M4
 members:                 # mã nội bộ do nhóm đặt
   - id: TV1
     github: ""

@@ -13,15 +13,15 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Chỉ số phù hợp** (ví dụ độ chệch và giới hạn đồng thuận; Se, Sp, PPV, NPV, AUC; RMSE, R²; tỷ số nguy cơ)
 
-[ĐIỀN M3: chỉ số phù hợp]
+Trên QAMEBI, ở độ nhạy 111/123 (90,2%), độ đặc hiệu tăng từ 23/109 (21,1%) lên 56/109 (51,4%). AUC tăng từ 0,574 lên 0,809. Với ngưỡng khóa, TP giảm từ 115 còn 110 trong khi FP giảm từ 97 còn 53. [Bảng số liệu](../data/processed/shape_evaluation.csv).
 
 **Bất định** (khoảng tin cậy 95% cho mỗi chỉ số, cách tính)
 
-[ĐIỀN M3: bất định]
+ΔSp trên QAMEBI +30,3 điểm phần trăm (KTC 95% +10,1 đến +45,9). ΔAUC +0,235 (KTC 95% +0,166 đến +0,305). Khi giữ ngưỡng, ΔSe −4,1 điểm phần trăm (KTC 95% −9,8 đến +0,8). Bootstrap ghép cặp phân tầng, 5.000 lần. Báo độ nhạy/đặc hiệu từng nhánh dưới dạng số đếm và tập trung khoảng tin cậy vào chênh lệch ghép cặp.
 
 **Chẩn đoán giả định** (đồ thị, kiểm tra và kết luận)
 
-[ĐIỀN M3: chẩn đoán giả định]
+Kiểm tra độc lập đã xác nhận khớp số ca, AUC, phân vùng BUS-BRA và trùng pixel chính xác. Đồ thị so chênh lệch cho thấy độ lớn hiệu ứng thay đổi giữa các bộ. QAMEBI thiếu mã bệnh nhân để kiểm tra cụm. Các mẫu bootstrap cố định mô hình và dùng đơn vị bệnh nhân hoặc ảnh theo bộ.
 
 ## Rủi ro
 
