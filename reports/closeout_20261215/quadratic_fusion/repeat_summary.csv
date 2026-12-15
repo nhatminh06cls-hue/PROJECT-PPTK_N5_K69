@@ -1,0 +1,5 @@
+﻿method,FN_min,FN_median,FN_max,FP_min,FP_median,FP_max,success
+processed_L0_sensitivity_cap,53,55.0,58,58,63.0,69,0
+processed_L0_sensitivity_flag_cap,53,55.0,58,58,63.0,69,0
+processed_L2_sensitivity_cap,51,55.0,59,62,64.0,68,0
+processed_L2_sensitivity_flag_cap,52,55.0,59,62,64.0,68,0

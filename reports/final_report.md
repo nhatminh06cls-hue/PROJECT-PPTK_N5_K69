@@ -1,4 +1,6 @@
-# Báo cáo cuối
+# Báo cáo cuối của hướng hình dạng và hồi quy mức xám
+
+Hồ sơ này được giữ theo lịch sử M4. Xem [tổng kết nghiên cứu R18 + R50 ngày 15/12/2026](closeout_20261215/README.md) cho giai đoạn nghiên cứu bổ sung và quyết định dừng thử nghiệm.
 
 Tối đa 3.000 từ, không tính phụ lục.
 
