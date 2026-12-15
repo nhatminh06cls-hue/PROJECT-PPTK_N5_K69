@@ -12,3 +12,9 @@ Nếu không dùng, thay toàn bộ bảng bằng câu: "Không sử dụng côn
 | Codex (GPT-6) | 2026-12-03 | Soạn hồ sơ M2–M4, lập pipeline tổng hợp và tái lập phép thử QAMEBI. | Y văn, kế hoạch phân tích, báo cáo, bảng tổng hợp, mã và notebook. | Đối chiếu trích dẫn theo nguồn, kiểm toán số đếm, chạy lại từ ZIP nguồn và kiểm tra bằng CI. | Làm rõ bước kéo giãn theo histogram và phạt L2 trong công thức. Bổ sung giới hạn do hồ sơ SAP viết hồi cứu và khác biệt ngưỡng. |
 
 Chúng tôi chịu trách nhiệm hoàn toàn về bài nộp. Không đưa dữ liệu nhận diện được hoặc dữ liệu hạn chế truy cập vào công cụ AI.
+
+## Cập nhật giai đoạn kết thúc 15/12/2026
+
+| Công cụ | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Giới hạn đã ghi nhận |
+|---|---|---|---|---|---|
+| Codex (GPT-6.1 cho phiên kết thúc, các phiên trước theo nhật ký cũ) | 2026-12-15 | Hỗ trợ mã ghép điểm, thống kê và tổng kết theo yêu cầu người phụ trách | reports/closeout_20261215 và scripts/check_busbra_closeout.py | Đối chiếu các bảng gốc, kiểm tra nghiệm hồi quy/LDA và phép chọn trọng số trong môi trường nghiên cứu, kiểm tra SHA-256 và đếm lại tỷ lệ từ số tổng hợp | Các quy tắc được khảo sát nhiều lần trên cùng mẫu. Snapshot mã chưa kèm đủ dữ liệu và môi trường để tái lập toàn bộ. Chưa có review độc lập mới. |

@@ -1,0 +1,212 @@
+[
+  {
+    "file": "reports/closeout_20261215/logistic_shape/summary.csv",
+    "source": "outputs/busbra_logistic_shape_20261215/summary.csv",
+    "sha256": "b81a61967af0f9ef71f6ffe2dd98da0ab830fa6613d0ee4c8e398208500d7e28"
+  },
+  {
+    "file": "reports/closeout_20261215/logistic_shape/paired.csv",
+    "source": "outputs/busbra_logistic_shape_20261215/paired.csv",
+    "sha256": "f40f658d68c82fa6a58c06de894d55416b782aadd95fe46992a7cbe14c443dca"
+  },
+  {
+    "file": "reports/closeout_20261215/logistic_shape/probability.csv",
+    "source": "outputs/busbra_logistic_shape_20261215/probability.csv",
+    "sha256": "4677d2e89a19c55e3f7a09c14b561c702c9ac9669c8a7975565648d41860cab5"
+  },
+  {
+    "file": "reports/closeout_20261215/logistic_shape/run.py",
+    "source": "outputs/busbra_logistic_shape_20261215/run.py",
+    "sha256": "74de66182f15eec224c74da2944a9be60876e79bb59bb6bb170ae2f6b965cb14"
+  },
+  {
+    "file": "reports/closeout_20261215/logistic_shape/check.py",
+    "source": "outputs/busbra_logistic_shape_20261215/check.py",
+    "sha256": "97f41f8c3f32d044463389de4261de4087066dafa0b469f7e017cd2be2db8f22"
+  },
+  {
+    "file": "reports/closeout_20261215/logistic_shape/PLAN.md",
+    "source": "outputs/busbra_logistic_shape_20261215/PLAN.md",
+    "sha256": "37de2869027bb5451d7db95c8cb7b06898583ef4cbd876cd23955b9760d104b7"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/summary.csv",
+    "source": "outputs/busbra_lda_features_20261215/summary.csv",
+    "sha256": "3d05f3e9899c9b3851ad53dff631a4f7961d53ea2257dbccfd44a62996a57798"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/paired.csv",
+    "source": "outputs/busbra_lda_features_20261215/paired.csv",
+    "sha256": "df73c262990a7a36859b1d7ea6ed9f8ce4131c849c65f6f7615d2244c58e26fd"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/probability.csv",
+    "source": "outputs/busbra_lda_features_20261215/probability.csv",
+    "sha256": "7bceef85c5ce9da2d6060fd6ee1db4536b10d79bd960302eb3030e4facbc709c"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/repeat_summary.csv",
+    "source": "outputs/busbra_lda_features_20261215/repeat_summary.csv",
+    "sha256": "37f724377fe5cf71ccb610e4ab428fe6d25c0aab5d6894db0eae624169deab7b"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/extract.py",
+    "source": "outputs/busbra_lda_features_20261215/extract.py",
+    "sha256": "6d9a2db234a58b0181c7921755487c69008c71f3ca0f6854ddb55fad8dc7bac4"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/lda.py",
+    "source": "outputs/busbra_lda_features_20261215/lda.py",
+    "sha256": "cf81efd8df11e48f458ec0900c5672c15087e5e46d0425edda5642c9407fa490"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/check.py",
+    "source": "outputs/busbra_lda_features_20261215/check.py",
+    "sha256": "3dd37e1bdf322c50142ff0f2f6d2bd1d0fe5bb3d2ce9e81202887c1c9f242be0"
+  },
+  {
+    "file": "reports/closeout_20261215/lda_features/PLAN.md",
+    "source": "outputs/busbra_lda_features_20261215/PLAN.md",
+    "sha256": "a6e3a2c110db1f01c3e8d5d7fab3b038f37a42cb5be3e66edf25192239c40bd1"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/summary.csv",
+    "source": "outputs/busbra_constrained_fusion_20261215/summary.csv",
+    "sha256": "435e0decc87f882a17cada7e9025e5335e2e617b998a5ea3a5b90bc13f54329c"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/paired.csv",
+    "source": "outputs/busbra_constrained_fusion_20261215/paired.csv",
+    "sha256": "8a7653eb534463a2e4ec1888249cde4a16e0405f5231a559ce7e2779d8d4152a"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/repeat_summary.csv",
+    "source": "outputs/busbra_constrained_fusion_20261215/repeat_summary.csv",
+    "sha256": "663f20b52e150cf79109f81ce9fda13e56cee6ab33abb87ade90e7a5298117df"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/fit.py",
+    "source": "outputs/busbra_constrained_fusion_20261215/fit.py",
+    "sha256": "1884f4dea76b394e8b93387cf13dc5bf79650924f9303c7e517e9be76c5fe0ef"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/check.py",
+    "source": "outputs/busbra_constrained_fusion_20261215/check.py",
+    "sha256": "92ba10a07160b5d9ba0bea775d78f31a266982f6d79582dc07d9f4b290b71032"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/linear_bound.py",
+    "source": "outputs/busbra_constrained_fusion_20261215/linear_bound.py",
+    "sha256": "82a9d224647809473fae92ec6d001f6fb485286294be0552297c7f7fa8b3116c"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/linear_bound_POSTHOC.csv",
+    "source": "outputs/busbra_constrained_fusion_20261215/linear_bound_POSTHOC.csv",
+    "sha256": "fb7e35e931ad39e19d4cc1e3ab6fed48ce1a85b70fa6a5f2d7df23490a1c0b95"
+  },
+  {
+    "file": "reports/closeout_20261215/constrained_fusion/PLAN.md",
+    "source": "outputs/busbra_constrained_fusion_20261215/PLAN.md",
+    "sha256": "e0590ff814a4c56fe11b4b259c27a8935bafb424048ccef5d84c22586e4c64dc"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/summary.csv",
+    "source": "outputs/busbra_quadratic_fusion_20261215/summary.csv",
+    "sha256": "a2ceca07d956b5ea62884ac3c4a57e7d056d5d6ffbcec58723a5aca258ce326f"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/paired.csv",
+    "source": "outputs/busbra_quadratic_fusion_20261215/paired.csv",
+    "sha256": "dfcfc5494ae21801da85908b1110ee33389a65b8b098c09103800dabd97efdb2"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/probability.csv",
+    "source": "outputs/busbra_quadratic_fusion_20261215/probability.csv",
+    "sha256": "b0bd9f543311e6b470c12fd714d3bbfd6cd892d567028c7da892c1405a937190"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/repeat_summary.csv",
+    "source": "outputs/busbra_quadratic_fusion_20261215/repeat_summary.csv",
+    "sha256": "08596fb9885e52e47440287382a47ed6ce8c286d56cfb58c0c9516bd979b7dab"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/run_quad.py",
+    "source": "outputs/busbra_quadratic_fusion_20261215/run_quad.py",
+    "sha256": "11903f1d5ce3fbbd2b80e3a312b1f47d1d082dba62c22833d900cd79e82ccef5"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/check.py",
+    "source": "outputs/busbra_quadratic_fusion_20261215/check.py",
+    "sha256": "2aeadc975a582ddebb23d374ebbf411c4d92ab76850854cf06f7482b31527a35"
+  },
+  {
+    "file": "reports/closeout_20261215/quadratic_fusion/PLAN.md",
+    "source": "outputs/busbra_quadratic_fusion_20261215/PLAN.md",
+    "sha256": "7b00adcd8de9894244d7450591e947088c4a6dfb282800abe7e656b6864dc19d"
+  },
+  {
+    "file": "reports/closeout_20261215/brightness/summary.csv",
+    "source": "outputs/busbra_light_20261214/summary.csv",
+    "sha256": "cb32e329c3c044c8da0129c751f23d887266f3199ab259ce6c0938b2f3e8bedd"
+  },
+  {
+    "file": "reports/closeout_20261215/brightness/order.csv",
+    "source": "outputs/busbra_light_20261214/order.csv",
+    "sha256": "67cbfc692884be954a00c4cc9381861aaf404fd0fac22d1a81a59e09bdd62279"
+  },
+  {
+    "file": "reports/closeout_20261215/brightness/brightness.py",
+    "source": "outputs/busbra_light_20261214/brightness.py",
+    "sha256": "394e972c24114486bf0b3e0784fb24b1f29fbff4aabc2a411ddf92f2d4f7f485"
+  },
+  {
+    "file": "reports/closeout_20261215/brightness/analysis.py",
+    "source": "outputs/busbra_light_20261214/analysis.py",
+    "sha256": "ac9631012c2e2651963fece31b07594ce1a2876665ba388102fbe4b46dba5dd9"
+  },
+  {
+    "file": "reports/closeout_20261215/brightness/sensitivity.py",
+    "source": "outputs/busbra_light_20261214/sensitivity.py",
+    "sha256": "ed165a42a432195f3c7bd50111406eaad6c5c4bbb249e2cb624803b40b084f52"
+  },
+  {
+    "file": "reports/closeout_20261215/brightness/PLAN.md",
+    "source": "outputs/busbra_light_20261214/PLAN.md",
+    "sha256": "1d4bab2557ad3116b2c6477ab99d3b0506ffaa37748c7b4b85cc87d130f6b462"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/summary.csv",
+    "source": "outputs/busbra_local_20261215/summary.csv",
+    "sha256": "6cee1b7211c5a7729a6a918962e0c928244626adea1246f7e4eb64c91484e7b7"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/posthoc.csv",
+    "source": "outputs/busbra_local_20261215/posthoc.csv",
+    "sha256": "5d319395ca1276ee2a098ae50fe82c1005f8d0e70dbd51859fc236a4dd254dcf"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/dose.csv",
+    "source": "outputs/busbra_local_20261215/dose.csv",
+    "sha256": "5f65798373e1544b9b50c7a10f554609db6b799c15a294ca593a0d1f76a00990"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/local_contrast.py",
+    "source": "outputs/busbra_local_20261215/local_contrast.py",
+    "sha256": "23905261f51d40337fbc213bf7ccdb5d008d9c0252251a3f9d113c0b7f41c0f6"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/evaluate.py",
+    "source": "outputs/busbra_local_20261215/evaluate.py",
+    "sha256": "eaabb18fbeb229c9ac4f9687c8748949038eef2ee8e80baacd246abdaa91a55d"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/dose.py",
+    "source": "outputs/busbra_local_20261215/dose.py",
+    "sha256": "3dfb21ff65dc568f2845fdbdb855dcc866c8a38bd3b5048d21f2acc8a17249b6"
+  },
+  {
+    "file": "reports/closeout_20261215/local_contrast/PLAN.md",
+    "source": "outputs/busbra_local_20261215/PLAN.md",
+    "sha256": "73ae1dc9521b54e9758c41546c62e841f819f1a865a601cea85c1f2b573784c6"
+  }
+]

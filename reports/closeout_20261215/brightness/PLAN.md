@@ -1,0 +1,6 @@
+# 14/12/2026 · Thử độ sáng trên BUS-BRA
+Phân tích thăm dò trên cùng mẫu đã xem. Không chọn lại ngưỡng, không học trọng số. So với 45 bỏ sót và 61 báo nhầm trên 1.064 người. Thành công khi bỏ sót <45 và báo nhầm ≤61. Kiểm tra cả các trường hợp mới sai.
+
+- Chính: tăng 3 mức trên ảnh đầu vào 224, vì kết quả trước ở 87 người bất đồng. Đối chứng thêm −6, −3, +6 và gamma 0,9 / 1,1. Cùng phép đổi cho mọi ảnh một người. Tính lại kênh xám có mặt nạ, giữ vùng cắt và hai đường khoanh khả dụng. Dùng thước đo hình học và chênh xám của ảnh nguồn như trước. Tính lại đồng thuận và bất đồng từ điểm trên ảnh biến đổi. Kiểm tra phụ khi khóa cả quyết định giãn và điều kiện bất đồng như ban đầu.
+- Chọn lọc định trước: (1) chỉ +3 cho 87 người bất đồng gốc, (2) đưa ảnh về gần trung vị tham chiếu bằng +3 nếu trung vị xám trong tổn thương thấp hơn trung vị của bốn phần kia, −3 nếu cao hơn, giữ nguyên nếu bằng. Thử riêng chỉ làm sáng nhóm dưới trung vị. Các thống kê ảnh đo trước khi đổi sáng, trung bình theo người.
+- Đếm mỗi người một lần. Xác định bao nhiêu lỗi có thể sửa nhờ ít nhất một trong sáu phép biến đổi (cận trên cần biết nhãn, không dùng như thuật toán), và những ca đúng dễ thành sai. So sánh đặc trưng những ca lỗi sửa được và không sửa được trong từng lớp. Mô tả độ ổn định theo phần, kiểm định McNemar chính xác hai phía. Không coi đây là xác nhận độc lập.

@@ -8,3 +8,10 @@ Ghi prompt quan trọng và lý do dùng. Nếu không dùng AI, ghi dòng: "Kh�
 | Trước 2026-12-03 | ChatGPT/Codex | “cậu tiếp tục thực hiện và triển khai để đưa ra một kết quả cuối” | Thử nghiệm và tổng hợp kết quả từ các bộ ảnh. | So sánh hai công thức ở độ nhạy mục tiêu, phép thử giữ ngưỡng BUS-BRA và phân tích giới hạn. | Đối chiếu số tổn thương ác phát hiện được, số tổn thương lành bị báo nhầm và KTC 95% với đầu ra phân tích. |
 | 2026-12-03 | Codex (GPT-6) | “repo tôi cũng làm rồi, bạn cứ làm theo hướng dẫn thôi” | Điền hồ sơ M1 trong repo của nhóm. | Tên đề tài, biểu mẫu câu hỏi, khai báo AI, nhật ký prompt và ghi chú tiến độ. | Đối chiếu từng tệp với hướng dẫn M1, giữ nguyên ô M2 và chạy bộ kiểm tra của repo. |
 | 2026-12-03 | Codex (GPT-6) | “làm nốt mấy phần này đi cả m234” | Hoàn thành quy trình M2–M4. | Hồ sơ mốc, mã tái lập và báo cáo. | Đọc hướng dẫn từng mốc, kiểm tra DOI, tái lập từ ZIP QAMEBI, chạy check và CI. |
+
+## Cập nhật kết thúc nghiên cứu
+
+| Ngày | Công cụ | Prompt | Mục đích | Đầu ra đã dùng | Cách kiểm chứng |
+|---|---|---|---|---|---|
+| 2026-12-15 | Codex | “thử logistic bậc hai có tương tác giữa điểm r18 và r50” | Đánh giá phép ghép phi tuyến với mốc 43 FN/59 FP | Bảng tổng hợp quadratic_fusion và mã nguồn | Đối chiếu người, điểm, nghiệm tối ưu và dự đoán giữ lại trong môi trường gốc |
+| 2026-12-15 | Codex | “thôi dừng nghiên cứu tại đây… giúp tôi đẩy lên git” | Kết thúc nghiên cứu, lưu kết quả và mã vào repo | Bản tổng kết BUS-BRA, số tổng hợp, snapshot mã, kiểm tra và ghi chú giới hạn | Đối chiếu SHA-256, kiểm tra tổng hợp, chạy kiểm tra repo trước khi đẩy nhánh |
