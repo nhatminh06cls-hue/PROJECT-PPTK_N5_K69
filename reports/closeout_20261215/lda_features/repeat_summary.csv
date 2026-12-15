@@ -1,0 +1,7 @@
+﻿method,FN_min,FN_median,FN_max,FP_min,FP_median,FP_max,success
+raw_both_half,56,61.0,64,52,57.0,63,0
+raw_both_cap,59,65.0,71,52,59.0,65,0
+processed_both_half,52,56.5,62,52,58.0,61,0
+processed_both_cap,52,59.0,65,49,56.0,65,0
+processed_both_half_flag,51,55.5,61,52,58.0,61,0
+processed_both_cap_flag,51,58.0,64,49,56.0,65,0

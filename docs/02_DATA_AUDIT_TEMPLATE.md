@@ -57,7 +57,7 @@ Kiểm tra khớp kích thước, mask hợp lệ và diện tích dương, nhã
 
 **Nhật ký làm sạch** (mỗi quy tắc, số bản ghi bị ảnh hưởng)
 
-[ĐIỀN M3: nhật ký làm sạch]
+BUS-BRA lấy ảnh có ID nhỏ nhất mỗi bệnh nhân trong từng phân vùng: 681 phát triển, 212 kiểm tra, 171 validation. BrEaST loại 4 ảnh bình thường, còn 252. QAMEBI ghép hợp lệ 232/232 cặp, loại 0 ảnh. Đối chiếu ảnh xám theo hash với 2.131 ảnh nguồn BUS-BRA/BrEaST, không có trùng pixel chính xác trong kiểm tra gốc. Notebook 01 kiểm tra lại tổng nhãn và miền giá trị của bảng tổng hợp.
 
 ## Tiêu chí đạt
 

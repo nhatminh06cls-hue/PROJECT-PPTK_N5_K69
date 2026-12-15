@@ -27,15 +27,15 @@ Dùng theo điều khoản tại các kho được liệt kê trong manifest. H�
 
 **Riêng tư và bảo mật** (biện pháp đã thực hiện theo quy định áp dụng)
 
-[ĐIỀN M4: riêng tư và bảo mật]
+Ảnh, mask, metadata cấp ca và điểm riêng nằm ngoài repo công khai. Repo có số đếm theo bộ, hệ số và mã. Tập gốc tải từ nguồn cấp phép, có ghi nguồn. Tài khoản nhóm cần kiểm tra quyền truy cập theo hướng dẫn của học phần.
 
 **Công bằng và sai lệch** (kết quả theo phân nhóm, giới hạn cỡ mẫu phân nhóm)
 
-[ĐIỀN M4: công bằng và sai lệch]
+Phân tích theo bộ ảnh cho thấy mức cải thiện khác nhau. Chưa đủ dữ liệu đồng nhất để đánh giá theo tuổi, thiết bị và nhóm chẩn đoán hiếm trên toàn bộ nguồn. Khác biệt theo nguồn có thể phản ánh nhiều yếu tố cùng lúc.
 
 **An toàn khi triển khai** (vai trò hỗ trợ, giám sát của người chuyên môn)
 
-[ĐIỀN M4: an toàn khi triển khai]
+Kết quả dùng trong đồ án thống kê. Dùng trong thực hành cần thẩm định tiền cứu trên quần thể đích, xem ảnh hưởng của người vẽ mask, chốt ngưỡng trước đánh giá và có giám sát chuyên môn.
 
 ## Tiêu chí đạt
 

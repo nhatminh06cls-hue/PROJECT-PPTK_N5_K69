@@ -47,7 +47,7 @@ Dùng toàn bộ mẫu đủ điều kiện ở các bộ công khai. Báo cỡ 
 
 **Thay đổi và lý do** (ngày, nội dung, lý do; không sửa đè kế hoạch cũ)
 
-[ĐIỀN M3: thay đổi và lý do]
+Trình tự thực tế: thí nghiệm vùng cắt và độ ổn định; chọn phép đo hình dạng và thử trên BrEaST; kiểm tra hai phân vùng BUS-BRA; khóa hai hệ số và phương án trước khi tính kết quả QAMEBI. Vì các bộ BUS-BRA và BrEaST đã được xem trước, kết quả của chúng được ghi là thăm dò. Số ca phát hiện bằng nhau có thể che các trường hợp đổi trạng thái, do đó báo số ca bỏ sót ở ngưỡng khóa riêng.
 
 ## Tiêu chí đạt
 

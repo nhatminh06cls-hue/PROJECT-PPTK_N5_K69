@@ -35,7 +35,7 @@ Dùng seed của phân tích gốc. QAMEBI: 91301. BrEaST: 90812. Ghi số lần
 
 **Kết quả chạy lại trên máy sạch** (ai chạy, ngày, kết quả, khác biệt)
 
-[ĐIỀN M3: kết quả chạy lại trên máy sạch]
+Ngày 03/12/2026, Codex chạy lại phép thử QAMEBI từ hai ZIP nguồn và mô hình đã khóa. 232 ca, độ nhạy/đặc hiệu, AUC và bốn KTC chênh lệch khớp kết quả lưu trong sai số số học 1e-10. CI thực thi ba notebook từ kernel sạch. Chờ một thành viên chưa viết mã xác nhận trên máy hoặc Codespace khác.
 
 ## Tiêu chí đạt
 
