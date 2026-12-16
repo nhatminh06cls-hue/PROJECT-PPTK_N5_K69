@@ -1,1 +1,7 @@
 claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer
+C01,Thêm hình dạng tăng độ đặc hiệu ở độ nhạy ít nhất 90% trên QAMEBI,data/summary/shape_evaluation.json,"+30,3 điểm phần trăm [10,1; 45,9]",,TV1 (phụ trách dự kiến),TV2 (chờ rà soát)
+C02,Mức tăng quan sát trên BrEaST còn bất định,data/summary/shape_evaluation.json,"+6,5 điểm phần trăm [-9,7; 28,6]",,TV1 (phụ trách dự kiến),TV2 (chờ rà soát)
+C03,Khóa ngưỡng BUS-BRA trên QAMEBI giảm báo nhầm và làm tăng số ca ác bỏ sót,data/summary/shape_evaluation.json,"FP 97 xuống 53; FN 8 lên 13; ΔSe -4,1 điểm phần trăm [-9,8; 0,8]",,TV1 (phụ trách dự kiến),TV2 (chờ rà soát)
+C04,Tăng AUC trên QAMEBI khi thêm hình dạng,data/summary/shape_evaluation.json,"+0,235 [0,166; 0,305]",,TV1 (phụ trách dự kiến),TV2 (chờ rà soát)
+CLOSE01,Hệ R18 + R50 sau các quy tắc đã thử đạt 43 FN và 59 FP trên 1064 người BUS-BRA,reports/closeout_20261215/milestones.csv,"90,41%; kết quả thăm dò sau lựa chọn quy tắc",,Codex hỗ trợ tổng hợp,Chưa review độc lập
+CLOSE02,Các phép ghép thống kê cuối chưa đạt mục tiêu dưới 43 FN và tối đa 59 FP,reports/closeout_20261215/README.md,"Logistic hình dạng, LDA, ghép có ràng buộc và logistic bậc hai trong cấu hình đã báo",,Codex hỗ trợ tổng hợp,Chưa review độc lập
