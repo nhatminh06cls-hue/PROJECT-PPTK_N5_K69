@@ -1,1 +1,14 @@
 file,column,description,type,unit,valid_range
+data/processed/shape_evaluation.csv,cohort,Tập đánh giá,category,,"BUS-BRA test, BUS-BRA validation, BrEaST hoặc QAMEBI"
+data/processed/shape_evaluation.csv,unit,Đơn vị quan sát,category,,patient hoặc lesion_image
+data/processed/shape_evaluation.csv,operating_point,Cách xác định ngưỡng,category,,matched_sensitivity hoặc busbra_locked_cutoff
+data/processed/shape_evaluation.csv,model,Nhánh hồi quy,category,,baseline hoặc shape
+data/processed/shape_evaluation.csv,n,Tổng số quan sát,integer,ca,>0
+data/processed/shape_evaluation.csv,benign,Số ca lành theo nhãn,integer,ca,>0
+data/processed/shape_evaluation.csv,malignant,Số ca ác theo nhãn,integer,ca,>0
+data/processed/shape_evaluation.csv,fp,Số ca lành báo nhầm,integer,ca,0..benign
+data/processed/shape_evaluation.csv,fn,Số ca ác bỏ sót,integer,ca,0..malignant
+data/processed/shape_evaluation.csv,auc,Diện tích dưới ROC của nhánh,number,tỷ lệ,0..1
+data/processed/shape_evaluation.csv,delta_spec,Đặc hiệu nhánh hình dạng trừ đối chứng,number,tỷ lệ,-1..1
+data/processed/shape_evaluation.csv,delta_spec_lo,Cận dưới KTC 95% của chênh lệch đặc hiệu,number,tỷ lệ,-1..1
+data/processed/shape_evaluation.csv,delta_spec_hi,Cận trên KTC 95% của chênh lệch đặc hiệu,number,tỷ lệ,-1..1

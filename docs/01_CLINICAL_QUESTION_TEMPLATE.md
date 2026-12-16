@@ -45,11 +45,11 @@ Trên ảnh siêu âm vú có vùng tổn thương đã khoanh và nhãn lành�
 
 **Giả thuyết H0 và Ha** (nếu câu hỏi là ước lượng, nêu đại lượng cần ước lượng và ngưỡng chấp nhận)
 
-[ĐIỀN M2: giả thuyết h0 và ha]
+Gọi ΔSp là độ đặc hiệu của nhánh thêm hình dạng trừ độ đặc hiệu đối chứng khi mỗi nhánh đạt độ nhạy ít nhất 90%. H0: ΔSp ≤ 0. Ha: ΔSp > 0. Báo ước lượng theo điểm phần trăm và KTC ghép cặp hai phía 95%. Tiêu chí thực hành của đồ án là ước lượng tăng ít nhất 5 điểm phần trăm với cận dưới KTC lớn hơn 0.
 
 **Tác động kỳ vọng** (kết quả giúp cải thiện điều gì, trong giới hạn nào)
 
-[ĐIỀN M2: tác động kỳ vọng]
+Ước lượng số báo dương tính giả có thể giảm khi giữ cùng mức phát hiện tổn thương ác trên bộ ảnh đánh giá. So thêm kết quả khi cố định ngưỡng từ BUS-BRA để nhận diện giới hạn chuyển ngưỡng.
 
 ## Tiêu chí đạt
 

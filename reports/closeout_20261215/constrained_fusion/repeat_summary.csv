@@ -1,0 +1,10 @@
+﻿method,FN_min,FN_median,FN_max,FP_min,FP_median,FP_max,success
+raw_weighted,52,55.0,59,61,65.5,71,0
+raw_mean_cap,52,56.0,59,59,62.0,69,0
+raw_fixed,50,50.0,50,62,62.0,62,0
+processed_weighted,48,54.0,61,62,67.0,74,0
+processed_mean_cap,51,55.5,58,59,62.0,68,0
+processed_fixed,45,45.0,45,59,59.0,59,0
+processed_flag_weighted,48,53.0,59,61,67.0,74,0
+processed_flag_mean_cap,51,55.0,57,59,62.0,68,0
+processed_flag_fixed,43,43.0,43,59,59.0,59,0
