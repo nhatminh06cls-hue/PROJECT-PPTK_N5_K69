@@ -1,10 +1,12 @@
 # Bản kê đóng góp
 
-> Ví dụ đã điền: [CONTRIBUTIONS.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/CONTRIBUTIONS.md)
-
 | Mã thành viên | Công việc | Issue, PR | Ước tính tỷ lệ |
 |---|---|---|---|
-| TV1 | Phụ trách dự kiến câu hỏi, kiểm toán nguồn và bản tổng hợp kết quả. Phần thực tế còn chờ thành viên xác nhận. | [M1 PR](https://github.com/nhatminh06cls-hue/PROJECT-PPTK_N5_K69/pull/1), [danh sách issue](https://github.com/nhatminh06cls-hue/PROJECT-PPTK_N5_K69/issues) | Chờ xác nhận |
-| TV2 | Phụ trách dự kiến đối chiếu kết quả và kiểm tra khả năng tái lập. Phần thực tế còn chờ thành viên xác nhận. | [Danh sách issue](https://github.com/nhatminh06cls-hue/PROJECT-PPTK_N5_K69/issues) | Chờ xác nhận |
+| TV1 | Định hướng câu hỏi nghiên cứu và mục tiêu giảm bỏ sót; tổ chức các vòng phân tích với hỗ trợ AI; tổng hợp kết quả, giới hạn và câu chuyện báo cáo; quản lý hồ sơ, mã và phiên bản tài liệu trong repo. | [Hồ sơ M1–M4](../reports/progress/), [tổng kết nghiên cứu](../reports/closeout_20261215/README.md), [slide báo cáo](../reports/slides/) | 53% |
+| TV2 | Đọc và tổng hợp tài liệu tham khảo; đối chiếu kết quả trình bày với bảng tổng hợp; rà soát nội dung và bố cục slide; chuẩn bị nội dung thuyết trình. | [Tổng quan tài liệu](03_LITERATURE_REVIEW_TEMPLATE.md), [slide và phần giải thích](../reports/slides/) | 47% |
+
+Phân công và tỷ lệ trên được cập nhật ngày 17/12/2026 theo xác nhận của người phụ trách nhóm trong hội thoại. Đây là tỷ lệ đóng góp ước tính, không suy ra từ số commit và không thay cho xác nhận review của một Pull Request.
+
+Các công việc có sử dụng AI được khai báo tại [AI_USAGE_DECLARATION.md](AI_USAGE_DECLARATION.md) và [nhật ký prompt](../prompts/PROMPT_LOG.md). Thành viên chịu trách nhiệm hiểu, kiểm tra và trình bày phần việc của mình.
 
 Đánh giá đồng đẳng nộp riêng cho giảng viên, không đưa vào repo.
