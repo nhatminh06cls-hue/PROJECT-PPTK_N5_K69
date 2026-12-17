@@ -15,3 +15,10 @@ Ghi prompt quan trọng và lý do dùng. Nếu không dùng AI, ghi dòng: "Kh�
 |---|---|---|---|---|---|
 | 2026-12-15 | Codex | “thử logistic bậc hai có tương tác giữa điểm r18 và r50” | Đánh giá phép ghép phi tuyến với mốc 43 FN/59 FP | Bảng tổng hợp quadratic_fusion và mã nguồn | Đối chiếu người, điểm, nghiệm tối ưu và dự đoán giữ lại trong môi trường gốc |
 | 2026-12-15 | Codex | “thôi dừng nghiên cứu tại đây… giúp tôi đẩy lên git” | Kết thúc nghiên cứu, lưu kết quả và mã vào repo | Bản tổng kết BUS-BRA, số tổng hợp, snapshot mã, kiểm tra và ghi chú giới hạn | Đối chiếu SHA-256, kiểm tra tổng hợp, chạy kiểm tra repo trước khi đẩy nhánh |
+
+## Cập nhật slide và phần đóng góp
+
+| Ngày | Công cụ | Prompt | Mục đích | Đầu ra đã dùng | Cách kiểm chứng |
+|---|---|---|---|---|---|
+| 2026-12-17 | ChatGPT/Codex | “như cũ là đẹp rồi nhưng bạn cần giải thích chi tiết hơn thôi” | Giữ bộ slide gọn, đưa phần giải thích sâu vào Notes | PowerPoint 21 slide và tài liệu giải thích từng trang | So sánh bản render 21 slide với bản cũ, không có trang thay đổi hình thức; kiểm tra toàn bộ Notes được lưu trong tệp |
+| 2026-12-17 | ChatGPT/Codex | “đẩy slide này lên git… phần đóng góp… 47–53” và xác nhận các việc đọc tài liệu, kiểm tra kết quả, rà slide, chuẩn bị thuyết trình | Đưa bộ slide mới nhất vào repo và cập nhật bản kê đóng góp | reports/slides; TV1 53%, TV2 47%; khai báo AI | Phân công và tỷ lệ theo xác nhận của người phụ trách; kiểm tra các tệp, liên kết và bộ kiểm tra của repo trước khi mở PR |

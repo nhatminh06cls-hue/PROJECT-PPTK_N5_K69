@@ -18,3 +18,9 @@ Chúng tôi chịu trách nhiệm hoàn toàn về bài nộp. Không đưa dữ
 | Công cụ | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Giới hạn đã ghi nhận |
 |---|---|---|---|---|---|
 | Codex (GPT-6.1 cho phiên kết thúc, các phiên trước theo nhật ký cũ) | 2026-12-15 | Hỗ trợ mã ghép điểm, thống kê và tổng kết theo yêu cầu người phụ trách | reports/closeout_20261215 và scripts/check_busbra_closeout.py | Đối chiếu các bảng gốc, kiểm tra nghiệm hồi quy/LDA và phép chọn trọng số trong môi trường nghiên cứu, kiểm tra SHA-256 và đếm lại tỷ lệ từ số tổng hợp | Các quy tắc được khảo sát nhiều lần trên cùng mẫu. Snapshot mã chưa kèm đủ dữ liệu và môi trường để tái lập toàn bộ. Chưa có review độc lập mới. |
+
+## Cập nhật tài liệu báo cáo 17/12/2026
+
+| Công cụ | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Giới hạn đã ghi nhận |
+|---|---|---|---|---|---|
+| ChatGPT/Codex | 2026-12-17 | Bổ sung giải thích điểm mô hình, phép đo ở đường biên, trung vị, kiểm định theo cặp, căn cứ ngưỡng và trọng số; đưa tài liệu lên repo; soạn lại bảng đóng góp theo xác nhận của người phụ trách | reports/slides, docs/CONTRIBUTIONS.md, prompts/PROMPT_LOG.md | Kiểm tra số liệu với các đầu ra phân tích đã lưu; kiểm tra 21 slide không đổi hình thức trình chiếu sau xuất lại; kiểm tra Notes và cấu trúc tệp PowerPoint; tỷ lệ 53%/47% theo thông tin người phụ trách cung cấp | Chưa kiểm tra trực tiếp bằng PowerPoint; các kết quả và quy tắc vẫn có tính thăm dò, chưa xác nhận trên người mới. Bảng đóng góp là tự khai của nhóm, không đo từ số commit. |
